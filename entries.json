@@ -1,0 +1,30 @@
+[
+  {
+    "file": "thm/2026-love-at-first-breach/cupidbot.md",
+    "title": "CupidBot",
+    "icon": "chat",
+    "event": "Love at First Breach",
+    "platform": "TryHackMe",
+    "date": "2026-02",
+    "category": "Web",
+    "difficulty": "Easy",
+    "points": 100,
+    "tools": []
+  },
+  {
+    "file": "thm/2026-love-at-first-breach/hidden-deep-into-my-heart.md",
+    "title": "Hidden Deep Into my Heart",
+    "label": "Hidden Deep",
+    "icon": "heart",
+    "event": "Love at First Breach",
+    "platform": "TryHackMe",
+    "date": "2026-02",
+    "category": "Web",
+    "difficulty": "Easy",
+    "points": 100,
+    "tools": [
+      "nmap",
+      "gobuster"
+    ]
+  }
+]
